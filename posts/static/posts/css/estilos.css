@@ -1,0 +1,39 @@
+body {
+    background-color: white;
+    color: black;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: lightblue;
+    padding: 20px;
+}
+
+h1 {
+    color:  #123456;
+    text-align: left;
+}
+main h2 {
+    color: #123456;
+    font-size: 30px;
+    margin-bottom: 18px;
+    border: 3px solid #123456;
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    text-align: center;
+}
+nav a {
+    color: black;
+    margin: 10px;
+}
+
+main {
+    padding: 20px;
+}
+
+footer {
+    background-color: white;
+    padding: 10px;
+    text-align: center;
+}
