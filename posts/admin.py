@@ -6,4 +6,4 @@ from .models import Post
 class PostAdmin(admin.ModelAdmin):
     list_display = ("titulo", "autor", "fecha_creacion", "estado")
     list_filter = ("estado", "fecha_creacion")
-    search_fields = ("titulo", "contenido", "autor")py manage.py check
+    search_fields = ("titulo", "contenido", "autor")

@@ -5,11 +5,5 @@ from . import views
 urlpatterns = [
     path('', views.inicio, name='inicio'),
     path('acerca/', views.acerca, name='acerca'),
-] 
-from . import views
-
-urlpatterns = [
-    path('', views.inicio, name='inicio'),
-    path('acerca/', views.acerca, name='acerca'),
     path('publicaciones/', views.lista_posts, name='lista_posts'),
 ]
