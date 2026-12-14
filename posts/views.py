@@ -26,12 +26,14 @@ def lista_posts(request):
             Q(contenido__icontains=busqueda)
         )
 
-    return render(request, "posts/lista_posts.html", {
-        "posts": posts,
-        "busqueda": busqueda
-    })
-
-
+    return render(
+        request,
+        "posts/lista_posts.html",
+        {
+            "posts": posts,
+            "busqueda": busqueda
+        }
+    )
 
 def gestion_posts(request):
 
