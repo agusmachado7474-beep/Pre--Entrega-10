@@ -1,0 +1,28 @@
+
+{% extends 'posts/base.html' %}
+
+{% block title %}Publicaciones{% endblock %}
+
+{% block content %}
+
+<h1>Publicaciones</h1>
+
+<a href="{% url 'crear_post' %}">Crear nueva publicación</a>
+
+{% for post in posts %}
+
+<div class="post">
+    <h2>{{ post.titulo }}</h2>
+    <p>Autor: {{ post.autor }}</p>
+    <p>{{ post.contenido|truncatewords:30 }}</p>
+
+    <a href="{% url 'detalle_post' post.pk %}">
+        Ver detalle
+    </a>
+</div>
+
+{% empty %}
+<p>No hay publicaciones disponibles.</p>
+{% endfor %}
+
+{% endblock %}
