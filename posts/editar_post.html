@@ -1,18 +1,19 @@
-
 {% extends 'posts/base.html' %}
 
-{% block title %}Crear publicación{% endblock %}
+{% block title %}Editar publicación{% endblock %}
 
 {% block content %}
 
-<h1>Crear nueva publicación</h1>
+<h2>Editar publicación</h2>
 
 <form method="POST" enctype="multipart/form-data">
     {% csrf_token %}
 
     {{ form.as_p }}
 
-    <button type="submit">Guardar publicación</button>
+    <button type="submit" class="boton-crear">
+        Guardar cambios
+    </button>
 </form>
 
 <br>

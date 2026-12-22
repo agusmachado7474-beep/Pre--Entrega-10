@@ -37,6 +37,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'posts',
 ]
 
 MIDDLEWARE = [
@@ -67,6 +68,9 @@ TEMPLATES = [
 ]
 WSGI_APPLICATION = 'blog_project.wsgi.application'
 ASGI_APPLICATION = 'blog_project.asgi.application'
+
+MEDIA_URL = '/media/'
+MEDIA_ROOT = BASE_DIR / 'media'
 
 # Database
 # https://docs.djangoproject.com/en/6.1/ref/settings/#databases
@@ -133,4 +137,6 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'posts.apps.PostsConfig',
-]
+] 
+MEDIA_URL = '/media/'
+MEDIA_ROOT = BASE_DIR / 'media'

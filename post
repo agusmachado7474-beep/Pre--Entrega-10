@@ -6,9 +6,7 @@ Post.objects.create(
 ) 
 def lista_posts(request):
 
-    posts = Post.objects.filter(
-        estado="publicado"
-    ).order_by("-fecha_creacion")
+    posts = Post.objects.all().order_by("-fecha_creacion")
 
     context = {
         "posts": posts

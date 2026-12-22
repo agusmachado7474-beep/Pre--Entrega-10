@@ -1,0 +1,27 @@
+{% extends 'posts/base.html' %}
+
+{% block title %}Detalle de publicación{% endblock %}
+
+{% block content %}
+
+<h2>{{ post.titulo }}</h2>
+
+{% if post.imagen %}
+    <img src="{{ post.imagen.url }}" alt="{{ post.titulo }}" width="400">
+{% endif %}
+
+<p><strong>Autor:</strong> {{ post.autor }}</p>
+
+<p><strong>Fecha de creación:</strong> {{ post.fecha_creacion|date:"d/m/Y" }}</p>
+
+<p><strong>Estado:</strong> {{ post.get_estado_display }}</p>
+
+<hr>
+
+<p>{{ post.contenido }}</p>
+
+<br>
+
+<a href="{% url 'lista_posts' %}">Volver a publicaciones</a>
+
+{% endblock %}

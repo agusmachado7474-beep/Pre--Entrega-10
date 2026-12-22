@@ -6,12 +6,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}Mi Blog{% endblock %}</title>
-    <link rel="stylesheet" href="{% static 'posts/css/estilos.css' %}">
+    <link rel="stylesheet" href="{% static 'posts/css/estilos.css' %}?v=2">
 </head>
 <body>
 
     <header>
         <h1>Mi Blog</h1>
+
+
         <nav>
             <a href="{% url 'inicio' %}">Inicio</a>
             <a href="{% url 'acerca' %}">Acerca de</a>

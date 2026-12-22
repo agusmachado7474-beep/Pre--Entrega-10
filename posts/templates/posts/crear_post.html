@@ -1,0 +1,34 @@
+{% extends 'posts/base.html' %}
+
+{% block title %}Crear publicación{% endblock %}
+
+{% block content %}
+
+<h2>Crear nueva publicación</h2>
+
+<form method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit" class="boton-crear">
+        Guardar publicación
+    </button>
+</form>
+
+<br>
+
+<a href="{% url 'lista_posts' %}">Volver a publicaciones</a>
+
+{% endblock %}
+<div class="barra-superior-posts">
+    <a href="{% url 'crear_post' %}" class="boton-crear">
+        Crear publicación
+    </a>
+
+    <form method="GET" class="form-buscador">
+        <div class="contenedor-buscador">
+            <!-- Tu buscador actual -->
+        </div>
+    </form>
+</div>
