@@ -13,9 +13,7 @@ def gestion_posts(request):
         'borradores': borradores,
         'archivados': archivados
     })
-    return render(request, 'posts/gestion_posts.html', {
-        'posts': posts
-    })
+   
 def lista_posts(request):
     posts = Post.objects.all()
     print("ESTOY EJECUTANDO LISTA_POSTS", posts.count())
